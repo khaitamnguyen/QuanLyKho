@@ -1,0 +1,10 @@
+backend/demo/target/
+*.class
+*.jar
+*.war
+*.log
+
+frontend/react/node_modules/
+frontend/react/dist/
+.env
+.env.local
